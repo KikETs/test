@@ -142,14 +142,19 @@ def insert_two_endpoints(base_tokens: list[str], pair: tuple[int, int], endpoint
     if a == b:
         raise ValueError(f"duplicate insertion pair {pair}")
 
+    # FIX (2026-11-18): a and b are insertion positions in the endpoint-removed token list
+    # (number of non-endpoint tokens before the endpoint; see endpoint_insertion_positions).
+    # Both endpoints must therefore be inserted *before* base_tokens[idx]. The original code
+    # appended the second endpoint after base_tokens[b], which shifted interior endpoints by
+    # one token (e.g. [*]CC([*])O -> [*]CC()[*]O).
     out: list[str] = []
     for idx in range(n + 1):
         if idx == a:
             out.append(endpoint_token)
-        if idx < n:
-            out.append(base_tokens[idx])
         if idx == b:
             out.append(endpoint_token)
+        if idx < n:
+            out.append(base_tokens[idx])
     return out
 
 

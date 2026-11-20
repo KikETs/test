@@ -1,0 +1,56 @@
+{
+  "source_campaign": "D:/AI팀_졸업자/김영규/동역학 결과/iScience_P4_priority_20261021/postprocessing_20261107/source_metadata",
+  "archive_root": "C:/Users/user/research/iscience_p4_inputs_20261107",
+  "output": "D:/AI팀_졸업자/김영규/동역학 결과/iScience_P4_priority_20261021/postprocessing_20261107",
+  "archive_output": "D:/AI팀_졸업자/김영규/동역학 결과/iScience_P4_priority_20261021/postprocessing_20261107/results",
+  "temperature_K": 353.0,
+  "formal_ion_charge": 1.0,
+  "saved_dt_ps": 0.5,
+  "association_dt_ps": 1.0,
+  "rdf_dt_ps": 0.5,
+  "rdf_bin_nm": 0.002,
+  "rdf_rmax_nm": 1.0,
+  "production_ps": 100000.0,
+  "max_cluster_shape": 101,
+  "copy_MB_s": 20,
+  "reserve_free_GiB": 80,
+  "windows_ns": [
+    [
+      "full_0_100ns_compatibility_diagnostic",
+      0,
+      100
+    ],
+    [
+      "fixed_5_20ns",
+      5,
+      20
+    ],
+    [
+      "fixed_10_25ns",
+      10,
+      25
+    ],
+    [
+      "fixed_10_50ns",
+      10,
+      50
+    ]
+  ],
+  "prefix_ns": [
+    25,
+    50,
+    75,
+    100
+  ],
+  "block_ns": 20,
+  "primary_association": "Li-TFSI RDF first minimum, at least two O contacts per molecular pair; no persistence",
+  "diffusion_reference": "Li atom and TFSI N marker; whole TFSI mass COM separately; all time origins at native 0.5 ps",
+  "coordinate_reference": "lab frame, incremental minimum-image unwrapping at every native frame; neutral collective charge displacement is translation invariant",
+  "claims": "Preprocessing and diagnostics only; retain signed fits; no automatic success or convergence classification",
+  "CPU_policy": "1133-share native Windows, one sequential worker, one numerical thread, BelowNormal priority, no GPU",
+  "keep_raw": "Read existing D-drive trajectories directly. Do not copy, modify, or remove raw MD files.",
+  "fit_origin_uncertainty": "No independent-error inference from overlapping time origins; candidates and independent packings retained separately",
+  "cutoff_fallback": "No default cutoff if RDF detection fails; report job for review",
+  "native_windows": true,
+  "source_drive_path": "D:/AI팀_졸업자/김영규/동역학 결과/iScience_P4_priority_20261021/md_results"
+}

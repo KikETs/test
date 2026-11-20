@@ -1,0 +1,172 @@
+{
+  "study": "P4 matched conditioning ablation and equal MD selection budget",
+  "training_mode": "full-data prospective generation; no holdout performance claim",
+  "training_rows": 6267,
+  "excluded_training_rows": 3,
+  "vocab": {
+    "[#Branch1]": 0,
+    "[#Branch2]": 1,
+    "[#C]": 2,
+    "[#N]": 3,
+    "[*]": 4,
+    "[=Branch1]": 5,
+    "[=Branch2]": 6,
+    "[=C]": 7,
+    "[=N]": 8,
+    "[=O]": 9,
+    "[=S]": 10,
+    "[Branch1]": 11,
+    "[Branch2]": 12,
+    "[C]": 13,
+    "[Cl]": 14,
+    "[EOS]": 15,
+    "[F]": 16,
+    "[N+1]": 17,
+    "[N]": 18,
+    "[O-1]": 19,
+    "[O]": 20,
+    "[PAD]": 21,
+    "[PH1]": 22,
+    "[P]": 23,
+    "[Ring1]": 24,
+    "[Ring2]": 25,
+    "[SOS]": 26,
+    "[S]": 27,
+    "[Si]": 28
+  },
+  "max_len": 37,
+  "normalization": {
+    "mode": "log1p_minmax_zscore_full_training",
+    "log_min": 2.4799969248050843e-06,
+    "log_max": 0.0015687688384473056,
+    "scaled_mean": 0.0392451268469646,
+    "scaled_std": 0.0365840106205364
+  },
+  "targets_S_cm": {
+    "LT": 3.3e-05,
+    "TT": 0.000752
+  },
+  "targets_c": {
+    "LT": -0.5401245484442025,
+    "TT": 12.00269902414074
+  },
+  "model_seeds": [
+    2026102101,
+    2026102102,
+    2026102103
+  ],
+  "epochs": 1200,
+  "batch_size": 256,
+  "d_model": 256,
+  "latent_dim": 128,
+  "base_lr": 0.0003,
+  "prior_lr": 3e-05,
+  "property_head_lr": 0.00015,
+  "adamw_weight_decay": 0.01,
+  "loss_config": {
+    "max_beta": 0.66,
+    "cyc_steps": 1200,
+    "num_cycles": 1,
+    "anneal_steps": 600,
+    "free_bits": 0.05,
+    "capacity_max": 0.0,
+    "capacity_inc": 0.0,
+    "gamma": 0.8,
+    "prop_w": 0.12,
+    "nce": 0.001,
+    "sig_pen_p": 0.0015,
+    "sig_pen_q": 0.002,
+    "imb": 0.04,
+    "mu_align_w": 0.0005,
+    "sigma_p_target": 0.215,
+    "sigma_q_target": 0.2,
+    "sigma_p_target_w": 0.11,
+    "sigma_q_target_w": 0.04,
+    "sigma_align_w": 0.016,
+    "sigma_p_var_floor": 0.05,
+    "sigma_p_var_w": 1.1,
+    "sigma_q_var_floor": 0.018,
+    "sigma_q_var_w": 0.1,
+    "sigma_p_upper_margin": 0.15,
+    "sigma_p_upper_w": 0.1,
+    "sigma_p_hi_ratio_target": 0.5,
+    "sigma_p_hi_ratio_tau": 0.03,
+    "sigma_p_hi_ratio_w": 0.03,
+    "mu_std_floor": 0.17,
+    "mu_std_w": 0.32,
+    "mu_std_global_floor": 0.2,
+    "mu_std_global_w": 0.28,
+    "mu_energy_floor": 0.04,
+    "mu_energy_w": 0.24,
+    "reg_warmup_steps": 700
+  },
+  "unconditional_ablation": "Remove scalar embedding and all scalar prior paths; learned condition-independent context and prior. Remove property regression and property contrastive objectives. Keep shared Transformer backbone and label-independent regularizers.",
+  "prior_training": "Same minibatches, epochs and learning rates for both modes; 3 matched training seeds; final epoch checkpoint selected without MD outcomes.",
+  "generation": {
+    "raw_per_model_seed_per_arm": 51200,
+    "batch_size": 128,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "arms": [
+      "LT",
+      "TT",
+      "unconditional"
+    ],
+    "retain_every_raw_draw": true
+  },
+  "library": {
+    "source": "PI1M_v2.csv",
+    "sample_size": 51200,
+    "sample_seed": 2026102140,
+    "sampling": "uniform without replacement by raw source row",
+    "cost_reported_separately": true,
+    "generation_budget_comparability": "Three generative arms each use 3 model seeds x 51200 raw draws. Library uses one prespecified 51200-row accessible pool; its screening cost is reported separately. All four arms receive six MD candidate slots."
+  },
+  "selection": {
+    "candidates_per_arm": 6,
+    "arms": [
+      "LT",
+      "TT",
+      "unconditional",
+      "library"
+    ],
+    "rule": "descending common PolyBERT-Ridge score after common chemistry and novelty gates; deterministic periodic-key tie break",
+    "novelty_reference": "union of generator and surrogate training structures",
+    "within_arm_deduplication": "pinned periodic canonical keys",
+    "cross_arm_overlap": "retain arm membership; report overlap; reuse MD only after full eligibility validation",
+    "md_outcome_used_for_selection": false
+  },
+  "MD": {
+    "independent_packings_per_candidate": 3,
+    "production_ns": 100,
+    "dt_fs": 1,
+    "thermostat": "v-rescale",
+    "tau_t_ps": 5,
+    "temperature_K": 353,
+    "ensemble": "NVT"
+  },
+  "success": {
+    "conductivity_threshold_S_cm": 0.0001,
+    "endpoint": "static cNE0 with HTP-MD-compatible analysis definition",
+    "statistical_unit": "candidate; three packings are nested repeats",
+    "unresolved_convergence": "retain candidate in denominator; report confirmed and possible yield bounds"
+  },
+  "scope": "72 prospective MD trajectory slots; sample size is an initial budget, not reviewer-specified or a power guarantee.",
+  "md_chemistry_eligibility": {
+    "formal_charge": 0,
+    "allowed_elements": [
+      "H",
+      "C",
+      "N",
+      "O",
+      "F",
+      "P",
+      "S",
+      "Cl",
+      "Br",
+      "I"
+    ],
+    "application": "identical to all four arms before ranking",
+    "topology_parameter_coverage": "separate pre-MD validation"
+  }
+}

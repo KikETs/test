@@ -1,0 +1,1363 @@
+{
+  "created_utc": "2026-10-21T03:42:25.733547+00:00",
+  "reason": "User directs 5090 to continue historical 60 candidates; 5070 finishes current trajectory then prioritizes P4.",
+  "manifest_sha256": "7596e2288cb717df07d548df64f1015f6d462b24b0d9d068e5d2b21eab035a19",
+  "preserved_secondary_job": "Traj_910000/packing_01",
+  "effective_owners": {
+    "Traj_910000/packing_01": "RTX-5070TI-HOME",
+    "Traj_910000/packing_02": "RTX-5090-7132",
+    "Traj_910000/packing_03": "RTX-5090-7132",
+    "Traj_910001/packing_01": "RTX-5090-7132",
+    "Traj_910001/packing_02": "RTX-5090-7132",
+    "Traj_910001/packing_03": "RTX-5090-7132",
+    "Traj_910002/packing_01": "RTX-5090-7132",
+    "Traj_910002/packing_02": "RTX-5090-7132",
+    "Traj_910002/packing_03": "RTX-5090-7132",
+    "Traj_910003/packing_01": "RTX-5090-7132",
+    "Traj_910003/packing_02": "RTX-5090-7132",
+    "Traj_910003/packing_03": "RTX-5090-7132",
+    "Traj_910004/packing_01": "RTX-5090-7132",
+    "Traj_910004/packing_02": "RTX-5090-7132",
+    "Traj_910004/packing_03": "RTX-5090-7132",
+    "Traj_910005/packing_01": "RTX-5090-7132",
+    "Traj_910005/packing_02": "RTX-5090-7132",
+    "Traj_910005/packing_03": "RTX-5090-7132",
+    "Traj_910006/packing_01": "RTX-5090-7132",
+    "Traj_910006/packing_02": "RTX-5090-7132",
+    "Traj_910006/packing_03": "RTX-5090-7132",
+    "Traj_910007/packing_01": "RTX-5090-7132",
+    "Traj_910007/packing_02": "RTX-5090-7132",
+    "Traj_910007/packing_03": "RTX-5090-7132",
+    "Traj_910008/packing_01": "RTX-5090-7132",
+    "Traj_910008/packing_02": "RTX-5090-7132",
+    "Traj_910008/packing_03": "RTX-5090-7132",
+    "Traj_910009/packing_01": "RTX-5090-7132",
+    "Traj_910009/packing_02": "RTX-5090-7132",
+    "Traj_910009/packing_03": "RTX-5090-7132",
+    "Traj_910195/packing_01": "RTX-5090-7132",
+    "Traj_910195/packing_02": "RTX-5090-7132",
+    "Traj_910195/packing_03": "RTX-5090-7132",
+    "Traj_910341/packing_01": "RTX-5090-7132",
+    "Traj_910341/packing_02": "RTX-5090-7132",
+    "Traj_910341/packing_03": "RTX-5090-7132",
+    "Traj_910608/packing_01": "RTX-5090-7132",
+    "Traj_910608/packing_02": "RTX-5090-7132",
+    "Traj_910608/packing_03": "RTX-5090-7132",
+    "Traj_910831/packing_01": "RTX-5090-7132",
+    "Traj_910831/packing_02": "RTX-5090-7132",
+    "Traj_910831/packing_03": "RTX-5090-7132",
+    "Traj_911008/packing_01": "RTX-5090-7132",
+    "Traj_911008/packing_02": "RTX-5090-7132",
+    "Traj_911008/packing_03": "RTX-5090-7132",
+    "Traj_911233/packing_01": "RTX-5090-7132",
+    "Traj_911233/packing_02": "RTX-5090-7132",
+    "Traj_911233/packing_03": "RTX-5090-7132",
+    "Traj_911337/packing_01": "RTX-5090-7132",
+    "Traj_911337/packing_02": "RTX-5090-7132",
+    "Traj_911337/packing_03": "RTX-5090-7132",
+    "Traj_911692/packing_01": "RTX-5090-7132",
+    "Traj_911692/packing_02": "RTX-5090-7132",
+    "Traj_911692/packing_03": "RTX-5090-7132",
+    "Traj_911758/packing_01": "RTX-5090-7132",
+    "Traj_911758/packing_02": "RTX-5090-7132",
+    "Traj_911758/packing_03": "RTX-5090-7132",
+    "Traj_912027/packing_01": "RTX-5090-7132",
+    "Traj_912027/packing_02": "RTX-5090-7132",
+    "Traj_912027/packing_03": "RTX-5090-7132",
+    "Traj_912116/packing_01": "RTX-5090-7132",
+    "Traj_912116/packing_02": "RTX-5090-7132",
+    "Traj_912116/packing_03": "RTX-5090-7132",
+    "Traj_912117/packing_01": "RTX-5090-7132",
+    "Traj_912117/packing_02": "RTX-5090-7132",
+    "Traj_912117/packing_03": "RTX-5090-7132",
+    "Traj_912118/packing_01": "RTX-5090-7132",
+    "Traj_912118/packing_02": "RTX-5090-7132",
+    "Traj_912118/packing_03": "RTX-5090-7132",
+    "Traj_912119/packing_01": "RTX-5090-7132",
+    "Traj_912119/packing_02": "RTX-5090-7132",
+    "Traj_912119/packing_03": "RTX-5090-7132",
+    "Traj_912120/packing_01": "RTX-5090-7132",
+    "Traj_912120/packing_02": "RTX-5090-7132",
+    "Traj_912120/packing_03": "RTX-5090-7132",
+    "Traj_912121/packing_01": "RTX-5090-7132",
+    "Traj_912121/packing_02": "RTX-5090-7132",
+    "Traj_912121/packing_03": "RTX-5090-7132",
+    "Traj_912122/packing_01": "RTX-5090-7132",
+    "Traj_912122/packing_02": "RTX-5090-7132",
+    "Traj_912122/packing_03": "RTX-5090-7132",
+    "Traj_912123/packing_01": "RTX-5090-7132",
+    "Traj_912123/packing_02": "RTX-5090-7132",
+    "Traj_912123/packing_03": "RTX-5090-7132",
+    "Traj_912124/packing_01": "RTX-5090-7132",
+    "Traj_912124/packing_02": "RTX-5090-7132",
+    "Traj_912124/packing_03": "RTX-5090-7132",
+    "Traj_912125/packing_01": "RTX-5090-7132",
+    "Traj_912125/packing_02": "RTX-5070TI-HOME",
+    "Traj_912125/packing_03": "RTX-5070TI-HOME",
+    "Traj_920000/packing_01": "RTX-5090-7132",
+    "Traj_920000/packing_02": "RTX-5090-7132",
+    "Traj_920000/packing_03": "RTX-5090-7132",
+    "Traj_920001/packing_01": "RTX-5090-7132",
+    "Traj_920001/packing_02": "RTX-5090-7132",
+    "Traj_920001/packing_03": "RTX-5090-7132",
+    "Traj_920002/packing_01": "RTX-5090-7132",
+    "Traj_920002/packing_02": "RTX-5090-7132",
+    "Traj_920002/packing_03": "RTX-5090-7132",
+    "Traj_920003/packing_01": "RTX-5090-7132",
+    "Traj_920003/packing_02": "RTX-5090-7132",
+    "Traj_920003/packing_03": "RTX-5090-7132",
+    "Traj_920004/packing_01": "RTX-5090-7132",
+    "Traj_920004/packing_02": "RTX-5090-7132",
+    "Traj_920004/packing_03": "RTX-5090-7132",
+    "Traj_920005/packing_01": "RTX-5090-7132",
+    "Traj_920005/packing_02": "RTX-5090-7132",
+    "Traj_920005/packing_03": "RTX-5090-7132",
+    "Traj_920006/packing_01": "RTX-5090-7132",
+    "Traj_920006/packing_02": "RTX-5090-7132",
+    "Traj_920006/packing_03": "RTX-5090-7132",
+    "Traj_920007/packing_01": "RTX-5090-7132",
+    "Traj_920007/packing_02": "RTX-5090-7132",
+    "Traj_920007/packing_03": "RTX-5090-7132",
+    "Traj_920008/packing_01": "RTX-5090-7132",
+    "Traj_920008/packing_02": "RTX-5090-7132",
+    "Traj_920008/packing_03": "RTX-5090-7132",
+    "Traj_920009/packing_01": "RTX-5090-7132",
+    "Traj_920009/packing_02": "RTX-5090-7132",
+    "Traj_920009/packing_03": "RTX-5090-7132",
+    "Traj_923637/packing_01": "RTX-5090-7132",
+    "Traj_923637/packing_02": "RTX-5090-7132",
+    "Traj_923637/packing_03": "RTX-5090-7132",
+    "Traj_925927/packing_01": "RTX-5090-7132",
+    "Traj_925927/packing_02": "RTX-5090-7132",
+    "Traj_925927/packing_03": "RTX-5090-7132",
+    "Traj_929539/packing_01": "RTX-5090-7132",
+    "Traj_929539/packing_02": "RTX-5090-7132",
+    "Traj_929539/packing_03": "RTX-5070TI-HOME",
+    "Traj_937091/packing_01": "RTX-5070TI-HOME",
+    "Traj_937091/packing_02": "RTX-5070TI-HOME",
+    "Traj_937091/packing_03": "RTX-5070TI-HOME",
+    "Traj_940962/packing_01": "RTX-5070TI-HOME",
+    "Traj_940962/packing_02": "RTX-5070TI-HOME",
+    "Traj_940962/packing_03": "RTX-5070TI-HOME",
+    "Traj_946267/packing_01": "RTX-5070TI-HOME",
+    "Traj_946267/packing_02": "RTX-5070TI-HOME",
+    "Traj_946267/packing_03": "RTX-5070TI-HOME",
+    "Traj_949935/packing_01": "RTX-5070TI-HOME",
+    "Traj_949935/packing_02": "RTX-5070TI-HOME",
+    "Traj_949935/packing_03": "RTX-5070TI-HOME",
+    "Traj_952800/packing_01": "RTX-5070TI-HOME",
+    "Traj_952800/packing_02": "RTX-5070TI-HOME",
+    "Traj_952800/packing_03": "RTX-5070TI-HOME",
+    "Traj_956920/packing_01": "RTX-5070TI-HOME",
+    "Traj_956920/packing_02": "RTX-5070TI-HOME",
+    "Traj_956920/packing_03": "RTX-5070TI-HOME",
+    "Traj_961779/packing_01": "RTX-5070TI-HOME",
+    "Traj_961779/packing_02": "RTX-5070TI-HOME",
+    "Traj_961779/packing_03": "RTX-5070TI-HOME",
+    "Traj_964989/packing_01": "RTX-5070TI-HOME",
+    "Traj_964989/packing_02": "RTX-5070TI-HOME",
+    "Traj_964989/packing_03": "RTX-5070TI-HOME",
+    "Traj_964990/packing_01": "RTX-5070TI-HOME",
+    "Traj_964990/packing_02": "RTX-5070TI-HOME",
+    "Traj_964990/packing_03": "RTX-5070TI-HOME",
+    "Traj_964991/packing_01": "RTX-5090-7132",
+    "Traj_964991/packing_02": "RTX-5070TI-HOME",
+    "Traj_964991/packing_03": "RTX-5090-7132",
+    "Traj_964992/packing_01": "RTX-5090-7132",
+    "Traj_964992/packing_02": "RTX-4070SUPER",
+    "Traj_964992/packing_03": "RTX-5090-7132",
+    "Traj_964993/packing_01": "RTX-4070SUPER",
+    "Traj_964993/packing_02": "RTX-5090-7132",
+    "Traj_964993/packing_03": "RTX-5090-7132",
+    "Traj_964994/packing_01": "RTX-5090-7132",
+    "Traj_964994/packing_02": "RTX-5070TI-HOME",
+    "Traj_964994/packing_03": "RTX-5070TI-HOME",
+    "Traj_964995/packing_01": "RTX-5090-7132",
+    "Traj_964995/packing_02": "RTX-5070TI-HOME",
+    "Traj_964995/packing_03": "RTX-5070TI-HOME",
+    "Traj_964996/packing_01": "RTX-5090-7132",
+    "Traj_964996/packing_02": "RTX-5070TI-HOME",
+    "Traj_964996/packing_03": "RTX-5070TI-HOME",
+    "Traj_964997/packing_01": "RTX-5090-7132",
+    "Traj_964997/packing_02": "RTX-5070TI-HOME",
+    "Traj_964997/packing_03": "RTX-5070TI-HOME",
+    "Traj_964998/packing_01": "RTX-5090-7132",
+    "Traj_964998/packing_02": "RTX-5070TI-HOME",
+    "Traj_964998/packing_03": "RTX-5070TI-HOME"
+  },
+  "moved_unstarted_jobs": [
+    "Traj_910000/packing_02",
+    "Traj_910001/packing_02",
+    "Traj_910002/packing_01",
+    "Traj_910002/packing_03",
+    "Traj_910003/packing_01",
+    "Traj_910003/packing_02",
+    "Traj_910004/packing_03",
+    "Traj_910005/packing_02",
+    "Traj_910006/packing_03",
+    "Traj_910007/packing_02",
+    "Traj_910008/packing_03",
+    "Traj_910009/packing_03",
+    "Traj_910195/packing_03",
+    "Traj_910341/packing_02",
+    "Traj_910608/packing_02",
+    "Traj_910831/packing_02",
+    "Traj_910831/packing_03",
+    "Traj_911008/packing_03",
+    "Traj_911233/packing_02",
+    "Traj_911692/packing_02",
+    "Traj_911758/packing_02",
+    "Traj_912116/packing_02",
+    "Traj_912116/packing_03",
+    "Traj_912117/packing_02",
+    "Traj_912118/packing_02",
+    "Traj_912119/packing_02",
+    "Traj_912120/packing_03",
+    "Traj_912121/packing_02",
+    "Traj_912122/packing_03",
+    "Traj_912123/packing_01",
+    "Traj_912123/packing_02",
+    "Traj_912124/packing_02",
+    "Traj_912125/packing_01",
+    "Traj_912125/packing_02",
+    "Traj_920000/packing_01",
+    "Traj_920000/packing_02",
+    "Traj_920001/packing_02",
+    "Traj_920002/packing_02",
+    "Traj_920003/packing_01",
+    "Traj_920003/packing_02",
+    "Traj_920004/packing_03",
+    "Traj_920005/packing_03",
+    "Traj_920006/packing_03",
+    "Traj_920007/packing_02",
+    "Traj_920007/packing_03",
+    "Traj_920008/packing_02",
+    "Traj_920009/packing_02",
+    "Traj_923637/packing_02",
+    "Traj_923637/packing_03",
+    "Traj_925927/packing_02",
+    "Traj_929539/packing_02",
+    "Traj_937091/packing_02",
+    "Traj_937091/packing_03",
+    "Traj_940962/packing_03",
+    "Traj_946267/packing_03",
+    "Traj_949935/packing_03",
+    "Traj_952800/packing_02",
+    "Traj_956920/packing_02",
+    "Traj_964989/packing_02",
+    "Traj_964990/packing_03",
+    "Traj_964991/packing_03",
+    "Traj_964992/packing_02",
+    "Traj_964993/packing_03",
+    "Traj_964994/packing_03",
+    "Traj_964995/packing_02",
+    "Traj_964996/packing_01",
+    "Traj_964996/packing_02",
+    "Traj_964997/packing_01",
+    "Traj_964997/packing_02",
+    "Traj_964998/packing_01",
+    "Traj_964998/packing_02"
+  ],
+  "moved_count": 71,
+  "input_or_scientific_protocol_changes": false,
+  "state_precondition": {
+    "RTX-5090-7132": {
+      "Traj_910000/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910001/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910002/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910002/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910003/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910003/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910004/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910005/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910006/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910007/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910008/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910009/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910195/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910341/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910608/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910831/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910831/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911008/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911233/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911692/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911758/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912116/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912116/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912117/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912118/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912119/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912120/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912121/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912122/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912123/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912123/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912124/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912125/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912125/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920000/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920000/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920001/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920002/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920003/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920003/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920004/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920005/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920006/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920007/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920007/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920008/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920009/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_923637/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_923637/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_925927/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_929539/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_937091/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_937091/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_940962/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_946267/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_949935/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_952800/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_956920/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964989/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964990/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964991/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964992/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964993/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964994/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964995/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964996/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964996/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964997/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964997/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964998/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964998/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      }
+    },
+    "RTX-5070TI-HOME": {
+      "Traj_910000/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910001/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910002/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910002/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910003/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910003/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910004/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910005/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910006/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910007/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910008/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910009/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910195/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910341/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910608/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910831/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_910831/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911008/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911233/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911692/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_911758/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912116/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912116/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912117/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912118/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912119/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912120/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912121/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912122/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912123/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912123/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912124/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912125/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_912125/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920000/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920000/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920001/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920002/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920003/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920003/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920004/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920005/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920006/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920007/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920007/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920008/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_920009/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_923637/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_923637/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_925927/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_929539/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_937091/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_937091/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_940962/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_946267/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_949935/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_952800/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_956920/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964989/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964990/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964991/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964992/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964993/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964994/packing_03": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964995/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964996/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964996/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964997/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964997/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964998/packing_01": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      },
+      "Traj_964998/packing_02": {
+        "state": {
+          "state": "prepared"
+        },
+        "has_md": false,
+        "has_log": false
+      }
+    }
+  },
+  "updated_utc": "2026-11-12T23:01:37.005838+00:00",
+  "weekend_reassignment": {
+    "previous_amendment_sha256": "02e768572492f8b0bc0934d9e2ba4919a062e1c1f709048edb43ecbc20a22a8b",
+    "jobs": [
+      "Traj_964994/packing_02",
+      "Traj_964994/packing_03",
+      "Traj_964995/packing_02",
+      "Traj_964995/packing_03",
+      "Traj_964996/packing_02",
+      "Traj_964996/packing_03",
+      "Traj_964997/packing_02",
+      "Traj_964997/packing_03",
+      "Traj_964998/packing_02",
+      "Traj_964998/packing_03"
+    ],
+    "reason": "User requests historical jobs on 5070 Ti ending before 2026-11-08 11:00 KST",
+    "desired_finish": "2026-11-08T08:00:00+09:00",
+    "service_expiry": "2026-11-08T10:28:00+09:00",
+    "selected_job_count": 10
+  },
+  "previous_assignment_sha256": "8421613feca7d788a944ca549a17166048f287b0cb6b4d764494eda281a12f86",
+  "scheduling_revision": "move_964992_pack3_20261113",
+  "handoff_20261108": {
+    "jobs": [
+      "Traj_912125/packing_02",
+      "Traj_912125/packing_03",
+      "Traj_929539/packing_03",
+      "Traj_937091/packing_01",
+      "Traj_937091/packing_02",
+      "Traj_937091/packing_03",
+      "Traj_940962/packing_01",
+      "Traj_940962/packing_02",
+      "Traj_940962/packing_03",
+      "Traj_946267/packing_01",
+      "Traj_946267/packing_02",
+      "Traj_946267/packing_03",
+      "Traj_949935/packing_01",
+      "Traj_949935/packing_02",
+      "Traj_949935/packing_03",
+      "Traj_952800/packing_01",
+      "Traj_952800/packing_02",
+      "Traj_952800/packing_03",
+      "Traj_956920/packing_01",
+      "Traj_956920/packing_02",
+      "Traj_956920/packing_03",
+      "Traj_961779/packing_01",
+      "Traj_961779/packing_02",
+      "Traj_961779/packing_03",
+      "Traj_964989/packing_01",
+      "Traj_964989/packing_02",
+      "Traj_964989/packing_03",
+      "Traj_964990/packing_01",
+      "Traj_964990/packing_02",
+      "Traj_964990/packing_03",
+      "Traj_964991/packing_01",
+      "Traj_964991/packing_02",
+      "Traj_964991/packing_03",
+      "Traj_964992/packing_01",
+      "Traj_964992/packing_02",
+      "Traj_964992/packing_03",
+      "Traj_964993/packing_01",
+      "Traj_964993/packing_02",
+      "Traj_964993/packing_03"
+    ],
+    "resume_key": "Traj_929539/packing_03",
+    "user_authorized": true,
+    "science_manifest_unchanged": true
+  },
+  "rebalance_20261112": {
+    "jobs": [
+      "Traj_964992/packing_02",
+      "Traj_964992/packing_03",
+      "Traj_964993/packing_01",
+      "Traj_964993/packing_02",
+      "Traj_964993/packing_03"
+    ],
+    "user_authorized": true,
+    "P5_finishes_first": true,
+    "unchanged_science_manifest": true,
+    "updated_utc": "2026-11-12T00:52:15.296567+00:00"
+  },
+  "three_host_rebalance": {
+    "selected_for_5090": [
+      "Traj_964991/packing_01",
+      "Traj_964991/packing_03",
+      "Traj_964992/packing_01",
+      "Traj_964993/packing_02",
+      "Traj_964993/packing_03"
+    ],
+    "previous_owners": {
+      "Traj_964991/packing_01": "RTX-5070TI-HOME",
+      "Traj_964991/packing_03": "RTX-5070TI-HOME",
+      "Traj_964992/packing_01": "RTX-5070TI-HOME",
+      "Traj_964993/packing_02": "RTX-4070SUPER",
+      "Traj_964993/packing_03": "RTX-4070SUPER"
+    },
+    "active_jobs_preserved": true,
+    "user_authorized": true,
+    "updated_utc": "2026-11-12T02:07:30.296474+00:00"
+  }
+}

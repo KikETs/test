@@ -1,0 +1,8 @@
+212c212
+<     windows = C['windows_ns'] if end_ps >= 100000 else [['pilot_0p1_0p5ns', .1, .5]]
+---
+>     windows = C['windows_ns']  # reference re-run: window list set per protocol by run_ref_cne0.py
+239c239
+<     for lag_ps in ([.5, 100, 500] if end_ps < 100000 else [1, 1000, 10000, 25000, 50000]):
+---
+>     for lag_ps in C['direct_lags_ps']:  # reference re-run: lags set per protocol

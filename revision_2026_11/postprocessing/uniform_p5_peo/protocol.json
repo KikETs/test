@@ -1,0 +1,62 @@
+{
+  "output": "C:/Users/user/research/iscience_non_p4_postprocess_20261109",
+  "temperature_K": 353.0,
+  "formal_ion_charge": 1.0,
+  "saved_dt_ps": 0.5,
+  "association_dt_ps": 1.0,
+  "rdf_dt_ps": 0.5,
+  "rdf_bin_nm": 0.002,
+  "rdf_rmax_nm": 1.0,
+  "production_ps": 100000.0,
+  "max_cluster_shape": 101,
+  "copy_MB_s": 20,
+  "reserve_free_GiB": 80,
+  "windows_ns": [
+    [
+      "full_0_100ns_compatibility_diagnostic",
+      0,
+      100
+    ],
+    [
+      "fixed_5_20ns",
+      5,
+      20
+    ],
+    [
+      "fixed_10_25ns",
+      10,
+      25
+    ],
+    [
+      "fixed_10_50ns",
+      10,
+      50
+    ]
+  ],
+  "prefix_ns": [
+    25,
+    50,
+    75,
+    100
+  ],
+  "block_ns": 20,
+  "primary_association": "Li-TFSI RDF first minimum, at least two O contacts per molecular pair; no persistence",
+  "diffusion_reference": "Li atom and TFSI N marker; whole TFSI mass COM separately; all time origins at native 0.5 ps",
+  "coordinate_reference": "lab frame, incremental minimum-image unwrapping at every native frame; neutral collective charge displacement is translation invariant",
+  "claims": "Preprocessing and diagnostics only; retain signed fits; no automatic success or convergence classification",
+  "CPU_policy": "1133-share native Windows; two isolated single-thread workers, BelowNormal, no GPU",
+  "keep_raw": "Read existing D-drive trajectories directly. Do not copy, modify, or remove raw MD files.",
+  "fit_origin_uncertainty": "No independent-error inference from overlapping time origins; candidates and independent packings retained separately",
+  "cutoff_fallback": "No default cutoff if RDF detection fails; report job for review",
+  "native_windows": true,
+  "input_junction": "C:/Users/user/research/iscience_non_p4_inputs_20261109",
+  "analysis_workers": 2,
+  "scope": "Frozen list of verified completed uniform, PEO, and P5 jobs; P4 and superseded legacy campaign excluded",
+  "raw_path_mode": "Read original D-drive files through an ASCII junction required by the native XDR library; no trajectory copy or raw edits",
+  "continuation_policy": "Original 0-50 plus restart 50-100; deduplicate only identical boundary frames; require exact 0.5 ps grid, matching atom order, box and coordinates",
+  "future_archives": "Not automatically added to this frozen analysis batch",
+  "provenance": {
+    "P4_postprocess_sha256": "55e1c4bf27325c4c59a3f300cc07becad820be902746689d8bbd668f7f6d2a76",
+    "P4_numerics_sha256": "27dc004e16067040d826d0ac3c7069204698cf88498d84b69eae713ab7b67fec"
+  }
+}

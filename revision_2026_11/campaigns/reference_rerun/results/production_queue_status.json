@@ -1,0 +1,241 @@
+{
+  "building": false,
+  "equilibrated": [
+    14027,
+    14094,
+    14164,
+    14748,
+    14754,
+    14764,
+    14768,
+    14769,
+    26640,
+    27053,
+    27154,
+    27601,
+    27607,
+    27624,
+    27628,
+    27650,
+    27655,
+    27659,
+    27670,
+    27710,
+    27761,
+    27830,
+    28610,
+    28752,
+    29099,
+    29412
+  ],
+  "jobs": {
+    "27710/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27710/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27628/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27628/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "14754/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "14754/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27670/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27670/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27624/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27624/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "14769/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "14769/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "14748/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14748/b": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14768/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14768/b": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14764/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14764/b": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "27655/a": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "27655/b": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "27659/a": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "27659/b": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "27650/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27650/b": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "27607/a": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "27607/b": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "26640/a": {
+      "status": "complete",
+      "device": "5090"
+    },
+    "26640/b": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "27601/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "27601/b": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "27053/a": {
+      "status": "complete",
+      "device": "5070ti-1"
+    },
+    "27053/b": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "14027/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14027/b": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "27761/a": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "27761/b": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "29099/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "29099/b": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14094/a": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "14094/b": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "29412/a": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "29412/b": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "28752/a": {
+      "status": "complete",
+      "device": "5070ti-1"
+    },
+    "28752/b": {
+      "status": "complete",
+      "device": "5070ti-1"
+    },
+    "27154/a": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "27154/b": {
+      "status": "complete",
+      "device": "5070ti-0"
+    },
+    "28610/a": {
+      "status": "complete",
+      "device": "5070ti-1"
+    },
+    "28610/b": {
+      "status": "complete",
+      "device": "5070ti-1"
+    },
+    "27830/a": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "27830/b": {
+      "status": "complete",
+      "device": "3090-0"
+    },
+    "14164/a": {
+      "status": "complete",
+      "device": "3090-1"
+    },
+    "14164/b": {
+      "status": "complete",
+      "device": "3090-1"
+    }
+  }
+}
